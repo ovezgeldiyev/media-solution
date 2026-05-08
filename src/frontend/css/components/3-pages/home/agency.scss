@@ -1,0 +1,91 @@
+.agency {
+  padding: 184px 0 153px;
+  background-color: #f2efe6;
+  &__inner {
+    &-title {
+      max-width: 890px;
+      margin: 0 auto;
+    }
+    h2 {
+      width: 72%;
+      max-width: 630px;
+      position: relative;
+      margin-bottom: 28px;
+    }
+    p {
+      width: 46%;
+      max-width: 407px;
+      margin: 0 0 0 auto;
+    }
+    span {
+      position: absolute;
+      top: 100%;
+      left: 53%;
+      width: 67px;
+      height: 67px;
+      display: flex;
+      transform: rotate(-10deg);
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 1380px
+@mixin agency-xxxlg-xxxxlg {
+  .agency {
+    padding: 150px 0 120px;
+  }
+}
+// 1180px
+@mixin agency-xlg-xxlg {
+  .agency {
+    padding: 120px 0 90px;
+  }
+}
+// 930px
+@mixin agency-md-lg {
+  .agency {
+    padding: 90px 0 75px;
+    &__inner {
+      span {
+        width: 50px;
+        height: 50px;
+      }
+    }
+  }
+}
+// 750px
+@mixin agency-sm-md {
+  .agency {
+    padding: 77px 0 63px;
+    &__inner {
+      padding: 0 16px;
+      h2 {
+        width: 100%;
+        margin-bottom: 48px;
+      }
+      span {
+        left: 40px;
+        top: calc(100% + 15px);
+      }
+      p {
+        width: 65%;
+      }
+    }
+  }
+}
+// 540px
+@mixin agency-xsm-sm {
+  .agency {
+    &__inner {
+      span {
+        left: 40px;
+        top: calc(100% + 15px);
+        width: 28px;
+        height: 28px;
+        transform: rotate(0);
+      }
+    }
+  }
+}

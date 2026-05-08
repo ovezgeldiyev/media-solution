@@ -1,0 +1,101 @@
+.privacy {
+  padding: 162px 0;
+  background-color: #f2efe6;
+  color: $main;
+  &Top {
+    max-width: 635px;
+    margin: 0 auto 140px;
+    text-align: center;
+    &__title {
+      margin-bottom: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    span {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      margin-bottom: 25px;
+      img {
+        width: 100%;
+      }
+    }
+    h1,
+    h2 {
+      margin-bottom: 16px;
+    }
+    p {
+      font-weight: 500;
+    }
+  }
+  &Content {
+    margin-bottom: 48px;
+    &:last-child {
+      margin: 0;
+    }
+
+  }
+}
+// 1380px
+@mixin privacy-xxxlg-xxxxlg {
+  .privacy {
+    padding: 150px 0 140px;
+    &Top {
+      margin-bottom: 110px;
+    }
+  }
+}
+// 1180px
+@mixin privacy-xlg-xxlg {
+  .privacy {
+    padding: 150px 0 110px;
+    &Top {
+      margin-bottom: 80px;
+    }
+    &Content {
+      margin-bottom: 36px;
+    }
+  }
+}
+// 930px
+@mixin privacy-md-lg {
+  .privacy {
+    padding: 140px 0 80px;
+    &Top {
+      margin-bottom: 60px;
+      &__title {
+        margin-bottom: 34px;
+      }
+      span {
+        width: 30px;
+        height: 30px;
+        margin-bottom: 16px;
+      }
+    }
+  }
+}
+// 540px
+@mixin privacy-xsm-sm {
+  .privacy {
+    padding: 135px 0 72px;
+    &Top {
+      &__title {
+        margin-bottom: 24px;
+      }
+      span {
+        width: 20px;
+        height: 20px;
+        margin-bottom: 8px;
+      }
+      h1,
+      h2 {
+        margin-bottom: 8px;
+      }
+    }
+    &Content {
+      margin-bottom: 24px;
+
+    }
+  }
+}

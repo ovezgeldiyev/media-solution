@@ -1,0 +1,168 @@
+.testimonials {
+  padding: 130px 0 160px;
+  background-color: #f2efe6;
+  &__inner {
+    &-slider {
+      margin: 0 -16px;
+      padding-top: 68px;
+      position: relative;
+    }
+  }
+  &Item {
+    padding: 40px 40px 60px 0;
+    border-top: 1px solid $main;
+    border-right: 1px solid $main;
+    border-radius: 0 16px 0 0;
+    margin: 0 16px;
+    &__text {
+      margin-bottom: 33px;
+      p {
+        max-width: 562px;
+      }
+    }
+    &__profile {
+      display: flex;
+      align-items: center;
+    }
+    &__avatar {
+      width: 64px;
+      height: 64px;
+      display: flex;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-right: 16px;
+      img {
+        @include fullImage;
+      }
+    }
+    &__name {
+      width: calc(100% - 80px);
+    }
+    h5 {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    p {
+      color: #2c2c2c;
+    }
+  }
+  .swiper {
+    &-buttons {
+      position: absolute;
+      bottom: 100%;
+      right: 16px;
+      display: flex;
+      button {
+        position: static !important;
+        width: 52px;
+        height: 52px;
+        display: flex;
+        color: $main;
+        cursor: pointer;
+        transition: 0.3s ease;
+        background-color: transparent;
+        transform: translate(0) !important;
+        margin: 0 6px 0 0 !important;
+        &::after {
+          display: none;
+        }
+        &:last-child {
+          margin: 0 !important;
+        }
+        svg {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+    &-button {
+      &-disabled {
+        opacity: 0.2 !important;
+      }
+      &-prev {
+        svg {
+          transform: scaleX(-1);
+        }
+      }
+    }
+  }
+}
+// 1380px
+@mixin testimonials-xxxlg-xxxxlg {
+  .testimonials {
+    padding: 110px 0 130px;
+  }
+}
+// 1180px
+@mixin testimonials-xlg-xxlg {
+  .testimonials {
+    padding: 90px 0 100px;
+    &__inner {
+      &-slider {
+        padding-top: 48px;
+        margin: 0 -12px;
+      }
+    }
+    .swiper {
+      &-buttons {
+        right: 12px;
+        button {
+          width: 40px;
+          height: 40px;
+        }
+      }
+    }
+    &Item {
+      padding: 30px 30px 40px 0;
+      margin: 0 12px;
+      &__text {
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
+// 930px
+@mixin testimonials-md-lg {
+  .testimonials {
+    padding: 70px 0 80px;
+  }
+}
+// 750px
+@mixin testimonials-sm-md {
+  .testimonials {
+    padding: 47px 0 55px;
+  }
+}
+// 540px
+@mixin testimonials-xsm-sm {
+  .testimonials {
+    .swiper {
+      &-buttons {
+        button {
+          width: 28px;
+          height: 28px;
+        }
+      }
+    }
+    &Item {
+      border-radius: 0 8px 0 0;
+      padding: 16px 16px 12px 0;
+      &__avatar {
+        width: 44px;
+        height: 44px;
+      }
+      &__name {
+        width: calc(100% - 60px);
+        h5,
+        p {
+          font-size: 14px;
+          line-height: 24px;
+          margin: 0;
+          br {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}

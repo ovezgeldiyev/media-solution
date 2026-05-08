@@ -1,0 +1,242 @@
+.industry {
+  color: #f2efe6;
+  background-color: #2c2c2c;
+  &__inner {
+    padding: 146px 0 172px;
+    border-top: 1px solid rgba($white, 0.3);
+    position: relative;
+  }
+  &Side {
+    position: absolute;
+    top: 10%;
+    left: 0;
+    width: 50px;
+    height: 74%;
+    &.right {
+      left: unset;
+      right: 0;
+    }
+    &::before {
+      position: absolute;
+      top: 50px;
+      left: 50%;
+      transform: translateX(-50%);
+      content: "";
+      height: calc(100% - 50px);
+      width: 1px;
+      background: linear-gradient(
+        180deg,
+        rgba(236, 237, 240, 0) 0%,
+        #ecedf0 19.27%,
+        #ecedf0 79.17%,
+        rgba(236, 237, 240, 0) 100%
+      );
+    }
+    &__icon {
+      width: 100%;
+      display: flex;
+      img {
+        width: 100%;
+      }
+    }
+  }
+  &Content {
+    border: 1px solid #f2efe6;
+    max-width: 1090px;
+    margin: 0 auto;
+    width: 85%;
+    border-radius: 16px;
+    &__inner {
+      padding: 0 56px;
+    }
+    &__head {
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid #f2efe6;
+      span {
+        width: 9px;
+        height: 9px;
+        display: block;
+        border-radius: 50%;
+        margin-right: 6px;
+        background-color: #d9d9d9;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  &Title {
+    border-bottom: 1px solid rgba($white, 0.3);
+    padding: 45px 40px 40px;
+    &__inner {
+      max-width: 855px;
+    }
+    h2 {
+      color: $primary;
+      margin-bottom: 5px;
+      max-width: 384px;
+      br {
+        &.mob {
+          display: none;
+        }
+      }
+    }
+    p {
+      b {
+        text-align: end;
+        display: block;
+        font-weight: 700;
+      }
+    }
+  }
+  &Item {
+    padding: 40px;
+    border-bottom: 1px solid rgba($white, 0.3);
+    &:last-child {
+      border: unset;
+    }
+    &__inner {
+      max-width: 855px;
+      margin: 0 auto;
+    }
+    &__head {
+      margin-bottom: 16px;
+    }
+    h3 {
+      font-family: $barlow;
+      span {
+        margin-right: 24px;
+        font-size: 75%;
+        line-height: 100%;
+        font-style: italic;
+        font-weight: 400;
+      }
+    }
+    p {
+      max-width: 395px;
+      margin: 0 0 0 auto;
+      text-align: end;
+    }
+  }
+}
+// 1380px
+@mixin industry-xxxlg-xxxxlg {
+  .industry {
+    &__inner {
+      padding: 130px 0;
+    }
+  }
+}
+// 1180px
+@mixin industry-xlg-xxlg {
+  .industry {
+    &__inner {
+      padding: 100px 0;
+    }
+    &Content {
+      &__inner {
+        padding: 0 40px;
+      }
+    }
+    &Title {
+      padding: 35px 30px 30px 30px;
+    }
+    &Item {
+      padding: 30px;
+    }
+  }
+}
+// 930px
+@mixin industry-md-lg {
+  .industry {
+    &__inner {
+      padding: 70px 0;
+    }
+    &Side {
+      width: 40px;
+      left: -15px;
+      &.right {
+        right: -15px;
+      }
+    }
+    &Content {
+      width: 88%;
+      &__inner {
+        padding: 0 30px;
+      }
+    }
+    &Title {
+      padding: 30px 24px 24px 24px;
+    }
+    &Item {
+      padding: 24px;
+    }
+  }
+}
+// 750px
+@mixin industry-sm-md {
+  .industry {
+    &Side {
+      display: none;
+    }
+    &Content {
+      width: 100%;
+    }
+  }
+}
+// 540px
+@mixin industry-xsm-sm {
+  .industry {
+    &__inner {
+      padding: 60px 0 45px;
+    }
+    &Content {
+      border-radius: 8px;
+      &__head {
+        padding: 6px 10px;
+        span {
+          width: 6px;
+          height: 6px;
+          margin-right: 4px;
+        }
+      }
+      &__inner {
+        padding: 0 16px 8px;
+      }
+    }
+    &Title {
+      padding: 35px 16px 16px 16px;
+      h2 {
+        margin-bottom: 18px;
+        br {
+          display: none;
+          &.mob {
+            display: block;
+          }
+        }
+      }
+      p {
+        b {
+          text-align: start;
+        }
+      }
+    }
+    &Item {
+      padding: 16px;
+      &__head {
+        margin-bottom: 10px;
+      }
+      h3 {
+        span {
+          font-size: 16px;
+          margin-right: 12px;
+        }
+      }
+      p {
+        text-align: start;
+      }
+    }
+  }
+}

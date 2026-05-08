@@ -1,0 +1,16 @@
+.visual {
+  padding: 98px 0;
+  background-color: #f2efe6;
+}
+// 1180px
+@mixin visual-xlg-xxlg {
+  .visual {
+    padding: 70px 0;
+  }
+}
+// 750px
+@mixin visual-sm-md {
+  .visual {
+    padding: 70px 0 45px;
+  }
+}

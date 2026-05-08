@@ -1,0 +1,337 @@
+// 1560px
+@include xxxxxlg-xxxxxxlg {
+  // @include hero-xxxxxlg-xxxxxxlg;
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 60px;
+    line-height: 122%;
+  }
+  h2 {
+    &.big {
+      font-size: 60px;
+      line-height: 115%;
+    }
+  }
+  h3 {
+    font-size: 28px;
+    line-height: 130%;
+  }
+  // home
+  @include hero-xxxlg-xxxxlg;
+  @include mission-xxxlg-xxxxlg;
+  @include services-xxxlg-xxxxlg;
+  @include ideas-xxxlg-xxxxlg;
+  @include showcase-xxxlg-xxxxlg;
+  @include industry-xxxlg-xxxxlg;
+  @include agency-xxxlg-xxxxlg;
+  @include team-xxxlg-xxxxlg;
+  @include testimonials-xxxlg-xxxxlg;
+  @include footer-xxxlg-xxxxlg;
+  // project
+  @include project-xxxlg-xxxxlg;
+  @include process-xxxlg-xxxxlg;
+  @include assets-xxxlg-xxxxlg;
+  @include discover-xxxlg-xxxxlg;
+  // privacy
+  @include privacy-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  h1 {
+    font-size: 55px;
+  }
+  h2 {
+    &.big {
+      font-size: 55px;
+    }
+  }
+  // home
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 40px;
+    line-height: 125%;
+    &.big {
+      font-size: 50px;
+    }
+  }
+  h3 {
+    font-size: 24px;
+  }
+  h5 {
+    font-size: 20px;
+    line-height: 130%;
+  }
+  body {
+    font-size: 16px;
+    line-height: 155%;
+  }
+  .button {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .video {
+    &__play {
+      width: 95px;
+      height: 95px;
+      border-width: 7px;
+      span {
+        &::before {
+          width: 6px;
+        }
+        &::after {
+          width: 6px;
+        }
+      }
+    }
+  }
+  // home
+  @include hero-xlg-xxlg;
+  @include mission-xlg-xxlg;
+  @include services-xlg-xxlg;
+  @include header-xlg-xxlg;
+  @include ideas-xlg-xxlg;
+  @include showcase-xlg-xxlg;
+  @include industry-xlg-xxlg;
+  @include agency-xlg-xxlg;
+  @include team-xlg-xxlg;
+  @include testimonials-xlg-xxlg;
+  @include footer-xlg-xxlg;
+  // project
+  @include project-xlg-xxlg;
+  @include process-xlg-xxlg;
+  @include visual-xlg-xxlg;
+  @include assets-xlg-xxlg;
+  @include discover-xlg-xxlg;
+  // privacy
+  @include privacy-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    &.big {
+      font-size: 45px;
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  // home
+  @include hero-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    font-size: 35px;
+    &.big {
+      font-size: 45px;
+    }
+  }
+  h3 {
+    font-size: 24px;
+  }
+  h5 {
+    font-size: 18px;
+  }
+  .input {
+    input,
+    textarea {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+  .video {
+    &__play {
+      width: 75px;
+      height: 75px;
+      border-width: 5px;
+      span {
+        &::before {
+          width: 5px;
+        }
+        &::after {
+          width: 5px;
+        }
+      }
+    }
+  }
+  // home
+  @include hero-md-lg;
+  @include clients-md-lg;
+  @include mission-md-lg;
+  @include showcase-md-lg;
+  @include industry-md-lg;
+  @include agency-md-lg;
+  @include team-md-lg;
+  @include testimonials-md-lg;
+  @include footer-md-lg;
+  // project
+  @include project-md-lg;
+  @include process-md-lg;
+  @include assets-md-lg;
+  @include discover-md-lg;
+  // privacy
+  @include privacy-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 24px;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 30px;
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h3 {
+    font-size: 20px;
+  }
+  h5 {
+    font-size: 16px;
+  }
+  body {
+    font-size: 14px;
+  }
+  // home
+  @include hero-sm-md;
+  @include clients-sm-md;
+  @include mission-sm-md;
+  @include services-sm-md;
+  @include ideas-sm-md;
+  @include industry-sm-md;
+  @include agency-sm-md;
+  @include team-sm-md;
+  @include testimonials-sm-md;
+  @include footer-sm-md;
+  // project
+  @include project-sm-md;
+  @include process-sm-md;
+  @include visual-sm-md;
+  @include assets-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  h2 {
+    &.big {
+      font-size: 30px;
+    }
+  }
+  @include hero-sm-md-extra;
+  @include showcase-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 36px;
+  }
+  h2 {
+    font-size: 24px;
+    &.big {
+      font-size: 24px;
+    }
+  }
+  h3 {
+    font-size: 18px;
+  }
+  .button {
+    font-size: 14px;
+    line-height: 20px;
+    span {
+      width: 16px;
+      height: 16px;
+      margin-left: 8px;
+    }
+  }
+  .input {
+    input,
+    textarea {
+      font-size: 14px;
+      line-height: 20px;
+      padding: 11px 0;
+    }
+  }
+  .video {
+    border-radius: 8px;
+    &__play {
+      width: 48px;
+      height: 48px;
+      border-width: 4px;
+      span {
+        &::before {
+          width: 3px;
+        }
+        &::after {
+          width: 3px;
+        }
+        img {
+          margin-left: 2px;
+        }
+      }
+    }
+  }
+  .editor-block {
+    h2,
+    h3 {
+      margin-bottom: 16px;
+      br {
+        display: none;
+      }
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  // home
+  @include hero-xsm-sm;
+  @include clients-xsm-sm;
+  @include mission-xsm-sm;
+  @include services-xsm-sm;
+  @include ideas-xsm-sm;
+  @include showcase-xsm-sm;
+  @include industry-xsm-sm;
+  @include agency-xsm-sm;
+  @include team-xsm-sm;
+  @include testimonials-xsm-sm;
+  @include footer-xsm-sm;
+  // project
+  @include project-xsm-sm;
+  @include process-xsm-sm;
+  @include assets-xsm-sm;
+  @include discover-xsm-sm;
+  // privacy
+  @include privacy-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+  @include clients-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

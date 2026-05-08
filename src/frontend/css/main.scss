@@ -1,0 +1,35 @@
+@import "./fonts/stylesheet.css";
+@import "./animate.css";
+@import "./components/mixin/mixin.scss";
+// 1-main components
+@import "./components/1-main/variables.scss";
+@import "./components/1-main/nulifier.scss";
+// 2-layout components
+@import "./components/2-layout/components.scss";
+@import "./components/2-layout/header.scss";
+@import "./components/2-layout/nav.scss";
+@import "./components/2-layout/footer.scss";
+@import "./components/2-layout/swiper.scss";
+// 3-pages components
+// home page
+@import "./components/3-pages/home/hero.scss";
+@import "./components/3-pages/home/clients.scss";
+@import "./components/3-pages/home/mission.scss";
+@import "./components/3-pages/home/services.scss";
+@import "./components/3-pages/home/ideas.scss";
+@import "./components/3-pages/home/showcase.scss";
+@import "./components/3-pages/home/industry.scss";
+@import "./components/3-pages/home/agency.scss";
+@import "./components/3-pages/home/team.scss";
+@import "./components/3-pages/home/testimonials.scss";
+// project page
+@import "./components/3-pages/project/project.scss";
+@import "./components/3-pages/project/process.scss";
+@import "./components/3-pages/project/visual.scss";
+@import "./components/3-pages/project/assets.scss";
+@import "./components/3-pages/project/discover.scss";
+// privacy page
+@import "./components/3-pages/privacy.scss";
+
+// responsive
+@import "./components/2-layout/responsive.scss";

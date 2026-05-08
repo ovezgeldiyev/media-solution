@@ -1,0 +1,167 @@
+.team {
+  margin: 186px 0 171px;
+  overflow: hidden;
+  &__inner {
+    &-title {
+      text-align: center;
+      position: relative;
+      margin-bottom: 56px;
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        content: "";
+        transform: translate(-50%, -50%);
+        width: 3000px;
+        height: 1px;
+        background-color: #312e2e;
+      }
+    }
+    &-row {
+      display: flex;
+      justify-content: center;
+    }
+    h2 {
+      padding: 0 30px;
+      background-color: $white;
+      display: inline-block;
+      position: relative;
+    }
+  }
+  &Item {
+    position: relative;
+    margin-right: 26px;
+    cursor: pointer;
+
+    &:hover {
+      .teamItem {
+        &__content {
+          opacity: 1;
+        }
+      }
+    }
+    &:last-child {
+      margin: 0;
+    }
+    &__image {
+      width: 104px;
+      height: 104px;
+      background: rgba(255, 255, 255, 0.002);
+      border-radius: 50%;
+      display: flex;
+      overflow: hidden;
+      box-shadow: 0px 0px 0px 1.62069px rgba(0, 0, 0, 0.06);
+      img {
+        @include fullImage;
+      }
+    }
+    &__content {
+      opacity: 0;
+      transition: 0.3s ease;
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+    }
+    h6 {
+      white-space: nowrap;
+      font-weight: 800;
+      font-family: $barlow;
+      margin-bottom: 10px;
+    }
+    p {
+      font-style: italic;
+    }
+  }
+}
+// 1380px
+@mixin team-xxxlg-xxxxlg {
+  .team {
+    margin: 150px 0;
+  }
+}
+// 1180px
+@mixin team-xlg-xxlg {
+  .team {
+    margin: 120px 0;
+  }
+}
+// 930px
+@mixin team-md-lg {
+  .team {
+    margin: 90px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+    }
+    &Item {
+      margin-right: 20px;
+      &__image {
+        width: 96px;
+        height: 96px;
+      }
+    }
+  }
+}
+// 750px
+@mixin team-sm-md {
+  .team {
+    margin: 70px 0 58px;
+    &__inner {
+      &-title {
+        margin-bottom: 20px;
+      }
+      &-row {
+        flex-wrap: wrap;
+        margin: 0 -18px;
+      }
+      h2 {
+        padding: 0 20px;
+      }
+    }
+    &Item {
+      width: calc(33.3% - 36px);
+      margin: 18px !important;
+      border-radius: 50%;
+      overflow: hidden;
+      &:hover {
+        img {
+          transform: scale(1.1);
+        }
+      }
+      &__image {
+        width: 100%;
+        height: unset;
+        padding-bottom: 100%;
+        img {
+          position: absolute;
+          top: 0;
+          left: 0;
+          transition: 0.3s ease;
+        }
+      }
+      &__content {
+        display: none;
+      }
+    }
+  }
+}
+// 540px
+@mixin team-xsm-sm {
+  .team {
+    &__inner {
+      &-row {
+        margin: 0 -12px;
+      }
+      h2 {
+        padding: 0 12px;
+      }
+    }
+    &Item {
+      width: calc(33.3% - 24px);
+      margin: 12px !important;
+    }
+  }
+}

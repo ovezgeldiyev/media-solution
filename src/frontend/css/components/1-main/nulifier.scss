@@ -1,0 +1,126 @@
+html,
+body {
+  scroll-behavior: smooth;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+button {
+  outline: none;
+}
+button:focus {
+  outline: none;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba($color: #000, $alpha: 0.2);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba($color: #000, $alpha: 0.3);
+}
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: $mainFont;
+  font-size: 18px;
+  color: $main;
+  line-height: 28px;
+  font-weight: 400;
+  background: $white;
+}
+a {
+  text-decoration: none;
+  opacity: 1;
+  color: $white;
+  transition: 0.3s ease;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.88;
+  }
+}
+ul {
+  li {
+    list-style: none;
+  }
+}
+.auto__container {
+  position: relative;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.editor-block {
+  h2,
+  h3 {
+    font-weight: 800;
+    margin-bottom: 24px;
+    font-family: $barlow;
+  }
+  h5 {
+    font-weight: 800;
+    margin-bottom: 16px;
+    font-family: $barlow;
+    &:last-child {
+      margin: 0;
+    }
+  }
+  p {
+    font-weight: 500;
+    margin-bottom: 16px;
+    &:last-child {
+      margin: 0;
+    }
+    a {
+      color: $main;
+      text-decoration: underline;
+    }
+  }
+  ul {
+    padding-left: 16px;
+    li {
+      font-weight: 500;
+      list-style: disc;
+    }
+  }
+  ol {
+    padding-left: 16px;
+    li {
+      font-weight: 500;
+      list-style: decimal;
+      list-style-type: decimal-leading-zero;
+    }
+  }
+  table {
+    td {
+      vertical-align: top;
+    }
+  }
+}
